@@ -8,7 +8,7 @@ rights: Short film screenshot and dialogue excerpt used for educational
   commentary and analysis. All rights remain with the original copyright
   holders. The video is linked from YouTube.
 source_url: https://www.youtube.com/watch?v=bedryRkYbuo
-image: /assets/images/Screenshot 2026-11-27 at 3.16.59 AM.png
+image: /assets/images/ex_machina_image.png
 image_alt: A humanoid AI robot, Ava, stands inside a laboratory facing a glass
   observation wall during her first interaction with Caleb in Ex Machina (2014).
 tags:
